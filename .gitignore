@@ -1,0 +1,11 @@
+# Secrets
+config.json
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+.DS_Store
